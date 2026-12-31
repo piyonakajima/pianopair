@@ -1,0 +1,6 @@
+StreamTest passed
+CaptureTest passed
+RenderTest OK: raw time, tempo, chord, groove, arpeggio, pedal, disconnect, long rests and 25,000 random events
+ScoreTest passed
+PreviewTest OK: 22050 Hz mono PCM16, velocity, sustain, 440 Hz tone, no extra notes, 30 s cap, polyphony, invalid input (186 ms desktop JVM)
+PianoLinkTest passed (host fakes, SDK_INT 31..36)
