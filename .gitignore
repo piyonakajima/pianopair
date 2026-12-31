@@ -1,0 +1,35 @@
+# Output and local Android development tools
+/build/
+/tooling/
+local.properties
+.gradle/
+.idea/
+*.iml
+.DS_Store
+
+# Signing material and private recovery archives
+private/
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+pass.txt
+*.properties.local
+*.zip
+.env
+.env.*
+
+# Only the checked release build belongs in the repository
+*.apk
+!/downloads/PianoPair-1.0.0.apk
+*.aab
+*.idsig
+
+# Personal recordings and interrupted takes
+*.take
+*.mid
+*.midi
+*.wav
+*.musicxml
+*.mxl
