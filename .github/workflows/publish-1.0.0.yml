@@ -2,7 +2,7 @@ name: Publish PianoPair 1.0.0
 on:
   push:
     branches: [main]
-    paths: [docs/releases/v1.0.0.md]
+    paths: [.github/workflows/publish-1.0.0.yml, docs/releases/v1.0.0.md]
   workflow_dispatch:
 
 permissions:
@@ -17,14 +17,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Fetch the signed APK and release notes from this exact commit
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          for path in downloads/PianoPair-1.0.0.apk docs/releases/v1.0.0.md; do
-            gh api -H "Accept: application/vnd.github.raw+json" \
-              "repos/$GITHUB_REPOSITORY/contents/$path?ref=$GITHUB_SHA" > "${path##*/}"
-          done
+          git init --quiet source
+          git -C source fetch --quiet --depth=1 --no-tags "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git -C source show "$GITHUB_SHA:downloads/PianoPair-1.0.0.apk" > PianoPair-1.0.0.apk
+          git -C source show "$GITHUB_SHA:docs/releases/v1.0.0.md" > v1.0.0.md
       - name: Check the published APK digest
         run: |
           set -euo pipefail
@@ -38,6 +36,12 @@ jobs:
           set -euo pipefail
           gh release create v1.0.0 PianoPair-1.0.0.apk SHA256SUMS \
             --target "$GITHUB_SHA" --title "PianoPair 1.0.0" --notes-file v1.0.0.md
-          gh release download v1.0.0 --dir verification
-          cmp verification/SHA256SUMS SHA256SUMS
-          cmp verification/PianoPair-1.0.0.apk PianoPair-1.0.0.apk
+      - name: Download both assets as a public visitor
+        run: |
+          set -euo pipefail
+          for file in PianoPair-1.0.0.apk SHA256SUMS; do
+            curl --fail --silent --show-error --location --retry 4 --retry-all-errors \
+              "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/v1.0.0/$file" -o "$file.downloaded"
+            cmp "$file" "$file.downloaded"
+            echo "$file matches the original."
+          done
