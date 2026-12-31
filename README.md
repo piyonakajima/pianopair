@@ -8,6 +8,13 @@ PianoPairは、Bluetooth MIDI対応のピアノとAndroidスマホをつない�
 
 Android 12以降で、Bluetooth LEとMIDIを使える端末が必要です。ピアノ側はBluetooth MIDI内蔵機種、またはMIDI OUTに接続した対応アダプターを使います。マイク録音には対応していません。
 
+<p align="center">
+  <img src="docs/phone.png" alt="スマホでピアノを登録する画面" width="30%">
+  <img src="docs/fold.png" alt="大画面で原演奏と補正版を聴き比べる画面" width="64%">
+</p>
+
+スマホと折りたたみ端末を開いたときの表示例です。演奏履歴にはテストデータを使っています。
+
 ## 最初の録音
 
 1. スマホで上のAPKをダウンロードし、ファイル管理アプリの「ダウンロード」から開いてインストールします。
