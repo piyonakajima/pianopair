@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="204" viewBox="0 0 830 204" role="img" aria-labelledby="title description">
+  <title id="title">One late note, before and after a 35% timing adjustment</title>
+  <desc id="description">The beat is at zero. Original is 30 milliseconds late. Polished is 19.5 milliseconds late. The difference is 10.5 milliseconds.</desc>
+  <rect width="830" height="204" rx="20" fill="#103d39"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="19">
+    <path d="M190 43V168M330 43V168M470 43V168M610 43V168M750 43V168" stroke="#46716b" stroke-dasharray="3 5"/>
+    <path d="M190 43V168" stroke="#deeee8" stroke-width="2"/>
+    <path d="M170 80H774M170 139H774" stroke="#688b85"/>
+    <g fill="#c4dfd9" text-anchor="middle" font-size="15">
+      <text x="190" y="29" fill="#fff">0 ms</text><text x="330" y="29">+10</text>
+      <text x="470" y="29">+20</text><text x="610" y="29">+30</text><text x="750" y="29">+40</text>
+    </g>
+    <g fill="#f5fbf1" font-weight="bold">
+      <text x="30" y="87">Original</text><text x="30" y="146">Polished</text>
+    </g>
+    <path d="M190 80H610" stroke="#ff9878" stroke-width="5"/>
+    <circle cx="610" cy="80" r="10" fill="#ff9878"/>
+    <path d="M190 139H463" stroke="#78e2bc" stroke-width="5"/>
+    <circle cx="463" cy="139" r="10" fill="#78e2bc"/>
+    <rect x="626" y="65" width="116" height="30" rx="7" fill="#103d39"/>
+    <rect x="479" y="124" width="123" height="30" rx="7" fill="#103d39"/>
+    <text x="634" y="87" fill="#ffb59d">+30 ms</text><text x="487" y="146" fill="#97f8ce">+19.5 ms</text>
+    <path d="M610 155V178H463M471 171L463 178L471 185" fill="none" stroke="#d2f5e8" stroke-width="2" stroke-linejoin="round"/>
+    <text x="625" y="184" font-size="16" fill="#d2f5e8">10.5 ms (35%)</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" role="img" aria-labelledby="title">
+  <title id="title">PianoPair</title>
+  <rect width="108" height="108" rx="24" fill="#103D39"/>
+  <path fill="#F5FBF1" d="M28 29H43V76Q43 80 39 80H32Q28 80 28 76Z
+                          M47 29H62V76Q62 80 58 80H51Q47 80 47 76Z
+                          M66 29H81V76Q81 80 77 80H70Q66 80 66 76Z"/>
+  <path fill="#103D39" d="M39 25H51V55Q51 58 48 58H42Q39 58 39 55Z
+                          M58 25H70V55Q70 58 67 58H61Q58 58 58 55Z"/>
+  <circle cx="72" cy="35" r="10" fill="#FF8664"/>
+</svg>

@@ -1,6 +1,6 @@
 # PianoPair の使い方
 
-[トップに戻る](../README.md)
+[日本語の README に戻る](../README.ja.md) · [English](../README.md) · [简体中文](../README.zh-CN.md)
 
 ## 初回の接続
 
